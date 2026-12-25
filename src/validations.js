@@ -32,7 +32,7 @@ export const isBetween = (min, max) => (property, value) => {
   if (value < min || value > max) {
     return {
       property,
-      reason: `Value must in between ${min} and ${max}`
+      reason: `Value must be between ${min} and ${max}`
     }
   }
 }
@@ -50,7 +50,7 @@ export const isLengthLessThan = (maxLength) => (property, value) => {
   if (value.length > maxLength) {
     return {
       property,
-      reason: `Value exceed max length. Got ${value.length}, expected less than or equal to ${maxLength}`
+      reason: `Value exceeds max length. Got ${value.length}, expected less than or equal to ${maxLength}`
     }
   }
 }
@@ -79,7 +79,7 @@ export const matchesStringArray = (allowedStrings) => (property, value) => {
   if (arr.length === 0) {
     return {
       property,
-      reason: `Property defined, but not value(s) were present`
+      reason: `Property defined, but no value(s) were present`
     }
   }
 
